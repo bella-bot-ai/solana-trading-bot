@@ -1,0 +1,25 @@
+{
+  "riskManagement": {
+    "initialCapital": 50,
+    "maxPositionSize": 10,
+    "maxPositionPercent": 0.20,
+    "maxSimultaneousPositions": 2,
+    "stopLossPercent": 0.12,
+    "takeProfitPercent": 0.25,
+    "portfolioStopLossPercent": 0.30,
+    "portfolioStopLossAmount": 15
+  },
+  "tokenCriteria": {
+    "minLiquidityUsd": 1000000,
+    "minAgeHours": 24,
+    "volumeTrendWindow": "4h",
+    "avoidMemecoins": true,
+    "minMarketCapForMeme": 50000000
+  },
+  "intervals": {
+    "marketScanSeconds": 15,
+    "positionCheckSeconds": 10,
+    "heartbeatMinutes": 5
+  },
+  "stateFile": "./state.json"
+}
